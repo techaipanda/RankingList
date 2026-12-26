@@ -1,8 +1,8 @@
 # RankingList · 值得看的榜单
 
-从大模型评测到一篇好文章，直接去发布方看最新排名。这里只收录榜单入口，不搬运每日名次。
+从大模型评测到一篇好文章，直接去发布方看最新排名。这里收录榜单入口及有明确统计口径的调查，标注数据来源与适用范围。
 
-**13 个领域 · 75 个入口**
+**18 个领域 · 100 个入口**
 
 [AI 模型与智能体 · 7](#list-1) ｜ [视频与短视频 · 4](#list-2) ｜ [热搜与公共话题 · 5](#list-3)
 
@@ -12,11 +12,15 @@
 
 [科研与知识传播 · 5](#list-10) ｜ [设计与视觉创作 · 5](#list-11) ｜ [应用与网站 · 5](#list-12)
 
-[硬件与技术评测 · 5](#list-13) ｜ [收录与纠错](#contribute)
+[硬件与技术评测 · 5](#list-13) ｜ [AI 知识创作者 · 5](#list-14) ｜ [自媒体与创作者增长 · 8](#list-15)
+
+[自由职业与接单 · 4](#list-16) ｜ [副业参与调查 · 3](#list-17) ｜ [赚钱教学与经营案例 · 5](#list-18)
+
+[收录与纠错](#contribute)
 
 **怎么选榜？** 找正在流行的内容，看热度和销量。找经得起时间检验的作品，看有投票门槛或加权机制的长期评分。选技术工具，先看测试任务是否贴近自己的用法。不同榜单的第一名回答的是不同问题。
 
-**访问提示**　† 表示本轮检查遇到访问限制、动态加载或未能确认完整榜单。部分页面需登录、切换地区或在客户端打开。
+**访问提示**　† 表示本轮检查遇到访问限制、动态加载或未能确认完整榜单。部分页面需登录、切换地区或在客户端打开。新增的创作者、自由职业、副业与经营类入口核查于 2026 年 12 月 26 日。
 
 <a id="list-1"></a>
 
@@ -184,11 +188,81 @@
 | [TOP500 · 超级计算机](https://www.top500.org/lists/top500/) | 按 Linpack 实测浮点性能排名，可查历届榜单。 |
 | [Green500 · 超算能效](https://www.top500.org/lists/green500/) | 比较每瓦浮点运算性能，适合与 TOP500 交叉查看。 |
 
+<a id="list-14"></a>
+
+## AI 知识创作者
+
+想找实操教程，先看中文年度榜里的「年度 AI 教程博主」和 YouTube 教育分类。想跟进论文讲解，可从 B 站样本里的「跟李沐学 AI」或 Youtop 里的 Two Minute Papers 看起。
+
+| 榜单 | 排名依据与用途 |
+| --- | --- |
+| [AIGCRank · 2025 年度 AI 博主](https://mp.weixin.qq.com/s/2sZbbUGBRhmfEBXgZI0M5g) † | 综合平台数据、影响力和内容质量评选，分教程、媒体等类别。属于年度入选名单，未公布精确权重。 |
+| [ShareAPI AI Atlas · B 站](https://shareapi.ai/media/platform/bilibili) | 按采集时公开粉丝数排列。核查时仅收录 3 个账号，适合找中文课程起点，不能代表全站前三。 |
+| [Favikon · YouTube AI 教育榜](https://app.favikon.com/public/ranking/creators/tech-software_ai-education_youtube/) | 以第三方 YouTube 评分排序，可对照粉丝和增长数据。公开预览前 5 名，完整榜需注册。 |
+| [Youtop · 人工智能频道](https://youtop.app/en/technology/artificial-intelligence) | 按订阅量排列收录的频道，含个人讲师和厂商。可从简介区分论文精读、编程课与产品发布。 |
+| [YouTubeTranscript.dev · The AI 30](https://www.youtubetranscript.dev/charts/top-ai-youtube-channels) | 按订阅量排列选取的 30 个相关频道，附近期视频文字稿入口。部分是综合科普频道，可先查讲解深度再关注。 |
+
+<a id="list-15"></a>
+
+## 自媒体与创作者增长
+
+| 榜单 | 排名依据与用途 |
+| --- | --- |
+| [飞瓜 · B 站 UP 主行业榜](https://bz.feigua.cn/ranking/categoryv2/0/1/0.html) | 按飞瓜指数排序，列出新增播放、点赞和评论。找 AI 创作者可先选「知识」或「科技」，再查近期投稿。 |
+| [飞瓜 · B 站 UP 主涨粉榜](https://bz.feigua.cn/ranking/Grow) | 可切日、周、月，看新增粉丝和涨粉率。两个飞瓜榜均为第三方统计，公开页只展示部分名次。 |
+| [新榜 · 平台榜单](https://ls.newrank.cn/rankmore) | 汇集抖音精选作者、快手 MCN 等多期榜单。各榜规则不同，先核对最近一期日期，部分已停更。 |
+| [vidIQ · YouTube 科技百强](https://vidiq.com/youtube-stats/top/category/tech/) | 按订阅数排名，附国家、视频量和累计观看量，覆盖数码与大众科技。 |
+| [Substack · 科技通讯 Top 25](https://substack.com/top/technology) | 平台公布的科技通讯和播客榜，可直接抽读文章。页面未披露完整排序公式。 |
+| [Graphtreon · Patreon 付费会员榜](https://graphtreon.com/top-patreon-creators) | 按付费会员数比较创作者的订阅规模，可切换播客、视频等分类。 |
+| [Graphtreon · Patreon 增长榜](https://graphtreon.com/top-growing-patreon) | 统计已有至少 300 名支持者的创作者，按过去一个月付费会员增长百分比排列。 |
+| [小报童专栏 · 订阅排行](https://xiaobaoto.com/ranking/) | 第三方汇总近 7 天新增和累计订阅。收入按现价乘订阅数估算，未扣优惠与退款，无法据此判断学员收益。 |
+
+<a id="list-16"></a>
+
+## 自由职业与接单
+
+| 榜单 | 排名依据与用途 |
+| --- | --- |
+| [Upwork · 2026 技能需求榜](https://www.upwork.com/research/in-demand-skills-2026) † | 以 2025 年美国客户签约项目的自由职业者收入为依据，分 6 类看需求规模和同比增长。技能总收入增长不等于个人涨薪。 |
+| [Fiverr · 2026 商业趋势指数](https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026) † | 从 2025 年 11 月至 2026 年 4 月的平台搜索数据找增长快的服务。搜索量不能当作成交量。 |
+| [YunoJuno · 2026 自由职业费率](https://www.yunojuno.com/freelancer-rates-report) | 用 2024–2025 年平台数据比较各领域高费率技能。美国按美元时薪、英国按英镑日薪展示，报价前先统一单位。 |
+| [牛津大学 Fairwork · 线上工作平台评分](https://fairwork.oii.ox.ac.uk/en/ratings/cloudwork/) | 按报酬、工作条件、合同、管理和劳动者代表机制打分，满分 10 分。可切换年份，在选接单平台前查权益保障。 |
+
+<a id="list-17"></a>
+
+## 副业参与调查
+
+下面按调查中的参与情况比较副业类型。问卷对象和年份不同，不能直接拼成一张全球收入榜。
+
+| 榜单 | 排名依据与用途 |
+| --- | --- |
+| [中国青年报 · 职场 B 计划](https://zqb.cyol.com/html/2021-01/07/nw.D110000zgqnb_20210107_4-03.htm) | 2021 年发布，调查 2,004 名职场青年，列出带货、写作与自媒体等选项占比。适合做历史对照。 |
+| [Markel Direct · 英国副业 Top 10](https://www.markeluk.com/knowledge-centre/uk-side-hustle-economy) | 保险商发布，Censuswide 于 2026 年 7 月调查 1,006 名已有副业的英国消费者，按常见程度列出前十。 |
+| [Omnisend · 四国副业调查](https://www.omnisend.com/side-hustles-report-2026/) | 营销软件商委托 Cint 于 2026 年 3 月调查美、英、加、澳共 4,511 人。可比较副业类型及线上卖家常用平台，注意报告偏重电商。 |
+
+<a id="list-18"></a>
+
+## 赚钱教学与经营案例
+
+**先看谁付钱、钱付给谁。** 课程销量只能反映购买情况。判断学员能否赚到钱，还需要同期全体学员人数、零收入和亏损比例、扣除成本后的收入中位数以及投入工时。本轮没有找到公开这些数据且可独立核验的导师榜。
+
+| 榜单 | 能用来判断什么 |
+| --- | --- |
+| [Apple 播客 · 中国大陆创业榜](https://podcasts.apple.com/cn/charts/1493) | 分热门节目和单集，适合先免费试听获客、定价和经营复盘。榜位只反映站内热度。 |
+| [Class Central · 创业课程分类推荐](https://www.classcentral.com/report/best-entrepreneurship-courses/) † | 2026 年编辑评选，按商业模式、销售等学习目标列出 7 门课及预计学时。包含商业课程，先核对授课方、费用和作业。 |
+| [Substack · 商业通讯 Top 25](https://substack.com/top/business) | 从平台榜找商业拆解与创业访谈。优先阅读列出获客成本、客户留存和失败原因的案例，留意作者自售产品。 |
+| [Shopify · 热销品类与增速榜](https://www.shopify.com/blog/trending-products) | 平台发布美国商家热销品类，文中增长榜对比 2025 与 2024 年 9 月。选品还要扣除进货、投放、物流和退货成本。 |
+| [TrustMRR · 创作者工具营收](https://trustmrr.com/category/content-creation) | 按累计营收浏览，对照近 30 天营收和月经常性收入。平台称接入支付数据核验，同时经营项目交易市场。样本自愿接入，营收不代表净利润。 |
+
+> **防骗提醒**　遇到保底回本、缴费解锁订单、先垫资刷单、拉人头返佣或贷款买课，先停止付款。小额返现也可能是诱饵。参见[中央网信办刊载的网络招工骗局案例](https://www.cac.gov.cn/2020-07/21/c_1596886053897954.htm)。
+
 <a id="contribute"></a>
 
 ## 收录与纠错
 
 优先收录发布方的一手榜单、公开评测和有稳定读者群的社区排行。第三方榜单应能说明数据来源或排序方法。平台热度榜即使没有公开完整算法，也可以用于观察站内趋势。广告位、无来源转载、个人随笔式推荐和一次性营销榜不收录。
+
+涉及赚钱教学时，请说明发布方是否卖课、收取推广佣金或经营相关交易平台。仅凭收入截图、成功学员故事或付费推荐排序的项目不收录。
 
 欢迎通过 Issue 或 Pull Request 补充榜单。请附上榜单名、官方直达链接、排序依据和适用场景。报告失效时，请注明跳转后的页面、访问地区或登录要求。
 
