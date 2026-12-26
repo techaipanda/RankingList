@@ -1,40 +1,157 @@
 # RankingList · 值得看的榜单
 
-从大模型评测到一篇好文章，直接去发布方看最新排名。这里收录榜单入口及有明确统计口径的调查，标注数据来源与适用范围。
+**21 个领域 · 124 个入口**　[定期报告与历史资料](archive.md) · [收录与纠错](#contribute)
 
-**18 个领域 · 100 个入口**
+[AI Skills 技能榜 · 9](#list-19) ｜ [AI 智能体、编程与 MCP · 8](#list-20) ｜ [AI 模型与推理服务 · 8](#list-1)
 
-[AI 模型与智能体 · 7](#list-1) ｜ [视频与短视频 · 4](#list-2) ｜ [热搜与公共话题 · 5](#list-3)
+[AI 图像、视频与语音 · 7](#list-21) ｜ [AI 产品与知识创作者 · 5](#list-14) ｜ [自媒体与创作者增长 · 7](#list-15)
 
-[文章与技术社区 · 7](#list-4) ｜ [开源与数字产品 · 4](#list-5) ｜ [游戏 · 8](#list-6)
+[自由职业与合同技能需求 · 3](#list-16) ｜ [副业与数字商品销量 · 5](#list-17) ｜ [赚钱教学与经营案例 · 4](#list-18)
 
-[电影、剧集与动画 · 7](#list-7) ｜ [图书、网文与漫画 · 7](#list-8) ｜ [音乐与播客 · 6](#list-9)
+[视频与短视频 · 4](#list-2) ｜ [热搜与公共话题 · 5](#list-3) ｜ [文章与技术社区 · 7](#list-4)
 
-[科研与知识传播 · 5](#list-10) ｜ [设计与视觉创作 · 5](#list-11) ｜ [应用与网站 · 5](#list-12)
+[开源与数字产品 · 4](#list-5) ｜ [游戏 · 8](#list-6) ｜ [电影、剧集与动画 · 7](#list-7)
 
-[硬件与技术评测 · 5](#list-13) ｜ [AI 知识创作者 · 5](#list-14) ｜ [自媒体与创作者增长 · 8](#list-15)
+[图书、网文与漫画 · 7](#list-8) ｜ [音乐与播客 · 6](#list-9) ｜ [科研与知识传播 · 5](#list-10)
 
-[自由职业与接单 · 4](#list-16) ｜ [副业参与调查 · 3](#list-17) ｜ [赚钱教学与经营案例 · 5](#list-18)
+[设计与视觉创作 · 5](#list-11) ｜ [应用与网站 · 5](#list-12) ｜ [硬件与技术评测 · 5](#list-13)
 
-[收录与纠错](#contribute)
+**怎么看日期**　本次专项核查于 2026-12-26，覆盖 AI、创作者、自由职业与副业。表中省略年份的日期均为 2026 年。周榜、滚动窗口和累计榜以打开时的页面为准。发行日期和模型月份只作更新线索，未标日期的榜单无法确认最近刷新时间。† 表示访问或完整核实受限。
 
-**怎么选榜？** 找正在流行的内容，看热度和销量。找经得起时间检验的作品，看有投票门槛或加权机制的长期评分。选技术工具，先看测试任务是否贴近自己的用法。不同榜单的第一名回答的是不同问题。
+**怎么选榜**　找近期机会先看周增量、订单与销量。判断长期口碑看累计评价及其样本量。热度、收入和利润分开看。
 
-**访问提示**　† 表示本轮检查遇到访问限制、动态加载或未能确认完整榜单。部分页面需登录、切换地区或在客户端打开。新增的创作者、自由职业、副业与经营类入口核查于 2026 年 12 月 26 日。
+<a id="list-19"></a>
+
+## AI Skills 技能榜
+
+找常用技能先看安装榜，发现新项目看周增榜。热度和自动扫描都不能证明安全。安装前核对仓库、维护者、脚本与权限。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [skills.sh · 累计安装榜](https://skills.sh/) | 累计 · 近 8 周活动 | 按单个 Skill 的累计安装量排序。8W Activity 显示近八周活动，主榜名次仍按累计量计算。 |
+| [ClawHub · 下载榜](https://clawhub.ai/skills?sort=downloads) | 累计下载 | 按下载量比较 OpenClaw 技能。重名时核对发布者，下载量不能推算独立用户数。 |
+| [The Skill Leaderboard · 仓库总榜](https://www.skillleaderboard.com/) | 12 月 25 日 | 按 GitHub 累计 Star 排列技能仓库，每日更新。一仓多技能共享仓库热度。 |
+| [技能仓库 · 每周新增 Star](https://www.skillleaderboard.com/weekly/stars) | 12 月 18–25 日 | 按七天内净增星数排序，适合发现近期受关注的技能包。 |
+| [技能仓库 · 每周增长率](https://www.skillleaderboard.com/weekly/growth) | 12 月 18–25 日 | 按七天 Star 增幅百分比排名，同时看起始星数，避免高估小基数项目。 |
+| [技能仓库 · 45 天新作](https://www.skillleaderboard.com/new) | 近 45 天 | 只看过去 45 天创建的仓库，按累计 Star 排序。老项目新发的单个技能不会因此入榜。 |
+| [Codex 兼容技能榜](https://www.skillleaderboard.com/agent/codex) | 12 月 25 日 | 按 Star 浏览声明兼容 Codex 的仓库，可筛选工程、媒体、设计等方向。 |
+| [Claude 兼容技能榜](https://www.skillleaderboard.com/agent/claude) | 12 月 25 日 | 按 Star 浏览声明兼容 Claude 的仓库，支持按用途筛选。兼容声明来自项目方。 |
+| [SkillRadar · 技能评估](https://agentskillradar.com/leaderboard) | 12 月 25 日 | 可切换综合分、实用性、增长和风险信号。核查时只覆盖 4 个来源的 120 项，最近刷新于 12 月 25 日。 |
+
+<a id="list-20"></a>
+
+## AI 智能体、编程与 MCP
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [OpenRouter · 应用与智能体](https://openrouter.ai/apps) | 本周增速 | 看 token 用量和本周增长，仅覆盖主动公开用量的应用。可对照模型榜区分工具和底层模型。 |
+| [Artificial Analysis · 编程智能体](https://artificialanalysis.ai/agents/coding-agents) | 日期未标 | 比较真实软件工程任务的综合表现、成本和耗时。注意区分模型、工具及运行配置。 |
+| [Terminal-Bench · 终端任务](https://www.tbench.ai/benchmarks) | 11 月 9 日发布 | 从标为 Current release 的版本进入 Leaderboard。核查时为 4.1 版，按任务通过情况比较智能体。 |
+| [MCP.so · AI 智能体网站流量](https://mcp.so/rankings/agents) | 滚动 30 天 | 以 Tranco 近 30 天综合域名排名衡量网站曝光，桌面和本地使用难以体现。 |
+| [MCP.so · 服务百强](https://mcp.so/rankings/servers) | 日期未标 | 综合搜索需求、GitHub Star 和站方质量检查，适合找主流集成。 |
+| [MCP.so · 新上架服务](https://mcp.so/rankings/new) | 近 30 天 | 在最近 30 天收录的服务里，结合浏览量、Star、安装和质量信号排名。 |
+| [MCP.so · 托管服务质量](https://mcp.so/rankings/quality) | 每日检测 | 每日检查响应、协议、登录说明和工具描述。满分 100，仅说明接入情况。 |
+| [MCP.so · CLI 工具](https://mcp.so/rankings/cli) | 累计 Star | 按 GitHub Star 排列面向开发者和智能体的命令行工具，含通用开发工具。 |
 
 <a id="list-1"></a>
 
-## AI 模型与智能体
+## AI 模型与推理服务
 
-| 榜单 | 排名依据与用途 |
-| --- | --- |
-| [Arena · 总览](https://arena.ai/leaderboard) † | 源自 Chatbot Arena，按真人盲测中的两两偏好排名，按任务切换。比较分数接近的模型时留意置信区间。 |
-| [Artificial Analysis · 模型](https://artificialanalysis.ai/leaderboards/models) | 第三方综合能力评测，可对照输出速度和价格选模型。 |
-| [SWE-bench](https://www.swebench.com/) | 修复真实 GitHub 问题并通过测试的比例。比较时要对齐数据集和智能体配置。 |
-| [LiveBench](https://livebench.ai/) † | 用持续更新的任务测试模型表现，跨版本比较前先核对题集。 |
-| [Hugging Face · MTEB](https://huggingface.co/spaces/mteb/leaderboard) | 多任务文本向量评测，做知识库时重点看目标语言的检索分项。 |
-| [OpenRouter · Rankings](https://openrouter.ai/rankings) | 按平台实际处理的 token 量观察模型采用情况，长文本任务权重较大。 |
-| [Hugging Face · 热门模型](https://huggingface.co/models?sort=trending) | 按社区趋势发现近期受关注的模型，下载前查许可证和硬件要求。 |
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [Arena · 总览](https://arena.ai/leaderboard) † | 日期未标 | 源自 Chatbot Arena，按真人盲测中的两两偏好排名，按任务切换。比较分数接近的模型时留意置信区间。 |
+| [Artificial Analysis · 模型](https://artificialanalysis.ai/leaderboards/models) | 日期未标 | 第三方综合能力评测，可对照输出速度和价格选模型。 |
+| [LiveBench 2.0](https://livebench.ai/) | 12 月 16 日 | 按多类实际任务加权评分，涵盖长程智能体、设计和编程。核查时最新版本为 2026-12-16，比较时固定版本。 |
+| [Hugging Face · MTEB](https://huggingface.co/spaces/mteb/leaderboard) | 各子榜独立 | 从 Featured leaderboards 进入检索或多语种分榜，按具体任务比较向量模型。各分榜独立更新。 |
+| [OpenRouter · 模型用量](https://openrouter.ai/rankings) | 12 月 25 日 | 按周看平台处理的 token 量，也可看编程、语言和工具调用。核查时数据截至 12 月 25 日。 |
+| [Artificial Analysis · API 服务商](https://artificialanalysis.ai/leaderboards/providers) | 日期未标 | 同一模型对比不同推理端点的价格、延迟和任务耗时。性能随服务商部署变化。 |
+| [Hugging Face · 热门模型](https://huggingface.co/models?sort=trending) | 趋势榜 | 按社区趋势发现近期受关注的模型，下载前查许可证和硬件要求。 |
+| [Hugging Face · 热门数据集](https://huggingface.co/datasets?sort=trending) | 趋势榜 | 按平台 Trending 排序找近期受关注的训练集和评测集，使用前核对许可及版本。 |
+
+<a id="list-21"></a>
+
+## AI 图像、视频与语音
+
+本组来自 Artificial Analysis 的独立任务榜。按人类两两偏好计算 Elo，分数接近时一起看置信区间和样本量。模型发布日期与榜单更新时间是两个不同的日期。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [文生图](https://artificialanalysis.ai/image/leaderboard/text-to-image) | 含 12 月模型 | 比较同一提示词下的生成偏好，可查看样本量、模型发布时间与千张报价。 |
+| [图像编辑](https://artificialanalysis.ai/image/leaderboard/editing) | 含 12 月模型 | 按编辑任务的人类偏好比较模型，适合需要保留原图细节的修改。 |
+| [文生视频](https://artificialanalysis.ai/video/leaderboard/text-to-video) | 含 12 月模型 | 比较文本提示生成视频的表现，另列每分钟价格。 |
+| [图生视频](https://artificialanalysis.ai/video/leaderboard/image-to-video) | 含 12 月模型 | 以输入图片为起点比较视频模型，选型时留意生成成本。 |
+| [视频编辑](https://artificialanalysis.ai/video/leaderboard/video-editing) | 含 12 月模型 | 比较对已有视频执行修改的表现，核对版本与票数。 |
+| [语音合成 · 原生音色](https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice) | 含 12 月模型 | 各家用自有音色参评，适合比较开箱即用的听感。 |
+| [语音合成 · 统一音色](https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice) | 含 12 月模型 | 使用相同的 8 个英美音色进行对照，结论仅适用于对应语种。 |
+
+<a id="list-14"></a>
+
+## AI 产品与知识创作者
+
+找中文 AI 教程作者可从[飞瓜 B 站行业榜](#list-15)进入「知识」或「科技」，再核对近期原创投稿。暂未核实覆盖全站、持续更新的 AI 专项 UP 主榜。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [Similarweb · AI 对话与工具网站](https://www.similarweb.com/top-websites/ai-chatbots-and-tools/) | 11 月流量 | 按月比较全球网站流量。核查时为 2026 年 11 月数据，12 月 1 日发布。原生应用使用量不在站点流量中。 |
+| [Hugging Face · 热门 Spaces](https://huggingface.co/spaces?sort=trending) | 趋势榜 | 按 Trending 找可在线试用的模型演示和智能体工具，留意运行状态。 |
+| [DEV · AI 文章周榜](https://dev.to/t/ai/top/week) | 本周 | 按 AI 标签查看本周社区热门文章，适合发现工具实测、代码教程和作者。 |
+| [Youtop · YouTube 人工智能频道](https://youtop.app/en/technology/artificial-intelligence) | 12 月 22 日 | 按订阅量排，含讲师和厂商。核查时数据截至 2026 年 12 月 22 日，可比较近月增长。 |
+| [YouTubeTranscript.dev · The AI 30](https://www.youtubetranscript.dev/charts/top-ai-youtube-channels) | 12 月 26 日当周 | 按订阅量列出选取的 30 个频道，含近期视频文字稿。核查时页面标注 2026 年 12 月 26 日当周。 |
+
+<a id="list-15"></a>
+
+## 自媒体与创作者增长
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [飞瓜 · B 站 UP 主行业榜](https://bz.feigua.cn/ranking/categoryv2/0/1/0.html) | 12 月 25 日 | 按飞瓜指数排序，列出新增播放、点赞和评论。找 AI 创作者可先选「知识」或「科技」，再查近期投稿。 |
+| [飞瓜 · B 站 UP 主涨粉榜](https://bz.feigua.cn/ranking/Grow) | 12 月 25 日 | 可切日、周、月，看新增粉丝和涨粉率。两个飞瓜榜均为第三方统计，公开页只展示部分名次。 |
+| [vidIQ · YouTube 科技百强](https://vidiq.com/youtube-stats/top/category/tech/) | 12 月 25 日 | 按订阅数排名，附国家、视频量和累计观看量，覆盖数码与大众科技。 |
+| [Substack · 科技通讯 Top 25](https://substack.com/top/technology) | 日期未标 | 平台公布的科技通讯和播客榜，可直接抽读文章。页面未披露完整排序公式。 |
+| [Graphtreon · Patreon 付费会员榜](https://graphtreon.com/top-patreon-creators) | 每日更新 | 按付费会员数比较创作者的订阅规模，可切换播客、视频等分类。 |
+| [Graphtreon · Patreon 增长榜](https://graphtreon.com/top-growing-patreon) | 近一个月 | 统计已有至少 300 名支持者的创作者，按过去一个月付费会员增长百分比排列。 |
+| [小报童专栏 · 订阅排行](https://xiaobaoto.com/ranking/) | 近 7 天新增 | 第三方汇总近 7 天新增和累计订阅，站方称每周一、四、日更新，未见明确数据截止日。收入按现价乘订阅数估算，未扣优惠与退款，无法据此判断学员收益。 |
+
+<a id="list-16"></a>
+
+## 自由职业与合同技能需求
+
+优先比较雇主发布了哪些需求，再查合同与实际雇佣。独立统计只覆盖其采集样本。[查看两份 12 月 Upwork 数据榜及往期报告](archive.md)。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [IT Jobs Watch · 英国合同岗位](https://www.itjobswatch.co.uk/Contract-IT-Job-Market) | 半年至 12 月 26 日 | 按招聘广告中的技能需求排名，列出同比变化、日薪中位数和在招数量。默认滚动半年，核查时截至 2026 年 12 月 26 日。 |
+| [IT Jobs Watch · 编程语言](https://www.itjobswatch.co.uk/Contract-IT-Job-Market/UK/Programming-Languages) | 半年至 12 月 26 日 | 限定英国合同岗位，按编程语言比较招聘需求和日薪。可切时间窗口，广告日薪不等于最终签约价。 |
+| [Freelancing Stats · Upwork 数据报告索引](https://freelancingstats.com/reports) | 各期独立 | 在页面内搜 Most In-Demand Upwork Skills 看近 28 天职位占比，搜 Fastest-Growing 看相邻两个 90 天窗口。先确认各报告日期，旧样本仅供对照。 |
+
+<a id="list-17"></a>
+
+## 副业与数字商品销量
+
+这些榜衡量商品和订阅需求。平台通常不区分兼职和全职卖家，也不披露每个卖家的成本。想了解人群参与比例，可查[历史副业调查](archive.md)。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [ThemeForest · 网站模板周榜](https://themeforest.net/top-sellers) | 本周 | 在 This week 看本周畅销主题与销量，可切上月。用于研究模板品类、售价和竞争程度。 |
+| [CodeCanyon · 插件与脚本周榜](https://codecanyon.net/top-sellers) | 本周 | 按平台周销量看插件和代码商品，估算成本时计入升级兼容和售后工时。 |
+| [Gumroad · 数字商品趋势榜](https://gumroad.com/discover) | 日期未标 | 默认 Trending 页观察近期受关注的独立数字商品，可按品类筛选。未公开统一统计窗口。 |
+| [itch.io · 游戏素材畅销榜](https://itch.io/game-assets/top-sellers) | 周期未公开 | 按 Top sellers 查看美术、音效等资源包，可细分格式和品类。平台未标明销量周期。 |
+| [itch.io · 创作工具畅销榜](https://itch.io/tools/top-sellers) | 周期未公开 | 独立开发者工具销量排序，适合观察编辑器、插件和工作流工具。平台未标明统计周期。 |
+
+<a id="list-18"></a>
+
+## 赚钱教学与经营案例
+
+**先看谁付钱、钱付给谁。** 课程销量只能反映购买情况。判断学员能否赚到钱，还需要同期全体学员人数、零收入和亏损比例、扣除成本后的收入中位数以及投入工时。截至 2026-12-26，尚未找到公开这些数据且可独立核验的导师榜。
+
+| 榜单 | 统计期或更新线索 | 排名依据与用途 |
+| --- | --- | --- |
+| [Apple 播客 · 中国大陆创业榜](https://podcasts.apple.com/cn/charts/1493) | 日期未标 | 分热门节目和单集，适合先免费试听获客、定价和经营复盘。榜位只反映站内热度。 |
+| [Substack · 商业通讯 Top 25](https://substack.com/top/business) | 日期未标 | 从平台榜找商业拆解与创业访谈。优先阅读列出获客成本、客户留存和失败原因的案例，留意作者自售产品。 |
+| [TrustMRR · 创作者工具营收](https://trustmrr.com/category/content-creation) | 含近 30 天 | 按累计营收浏览，对照近 30 天营收和月经常性收入。平台称接入支付数据核验，同时经营项目交易市场。样本自愿接入，营收不代表净利润。 |
+| [StartupsMRR · 订阅产品收入榜](https://startupsmrr.com/) | 可筛选 30 天增长 | 按月经常性收入排列。站方称从支付服务商读取数据。阅读时跳过赞助位。仅含自愿披露的项目，无法据此推断创业成功率。 |
+
+> **防骗提醒**　遇到保底回本、缴费解锁订单、先垫资刷单、拉人头返佣或贷款买课，先停止付款。小额返现也可能是诱饵。参见[中央网信办刊载的网络招工骗局案例](https://www.cac.gov.cn/2020-07/21/c_1596886053897954.htm)。
 
 <a id="list-2"></a>
 
@@ -188,74 +305,6 @@
 | [TOP500 · 超级计算机](https://www.top500.org/lists/top500/) | 按 Linpack 实测浮点性能排名，可查历届榜单。 |
 | [Green500 · 超算能效](https://www.top500.org/lists/green500/) | 比较每瓦浮点运算性能，适合与 TOP500 交叉查看。 |
 
-<a id="list-14"></a>
-
-## AI 知识创作者
-
-想找实操教程，先看中文年度榜里的「年度 AI 教程博主」和 YouTube 教育分类。想跟进论文讲解，可从 B 站样本里的「跟李沐学 AI」或 Youtop 里的 Two Minute Papers 看起。
-
-| 榜单 | 排名依据与用途 |
-| --- | --- |
-| [AIGCRank · 2025 年度 AI 博主](https://mp.weixin.qq.com/s/2sZbbUGBRhmfEBXgZI0M5g) † | 综合平台数据、影响力和内容质量评选，分教程、媒体等类别。属于年度入选名单，未公布精确权重。 |
-| [ShareAPI AI Atlas · B 站](https://shareapi.ai/media/platform/bilibili) | 按采集时公开粉丝数排列。核查时仅收录 3 个账号，适合找中文课程起点，不能代表全站前三。 |
-| [Favikon · YouTube AI 教育榜](https://app.favikon.com/public/ranking/creators/tech-software_ai-education_youtube/) | 以第三方 YouTube 评分排序，可对照粉丝和增长数据。公开预览前 5 名，完整榜需注册。 |
-| [Youtop · 人工智能频道](https://youtop.app/en/technology/artificial-intelligence) | 按订阅量排列收录的频道，含个人讲师和厂商。可从简介区分论文精读、编程课与产品发布。 |
-| [YouTubeTranscript.dev · The AI 30](https://www.youtubetranscript.dev/charts/top-ai-youtube-channels) | 按订阅量排列选取的 30 个相关频道，附近期视频文字稿入口。部分是综合科普频道，可先查讲解深度再关注。 |
-
-<a id="list-15"></a>
-
-## 自媒体与创作者增长
-
-| 榜单 | 排名依据与用途 |
-| --- | --- |
-| [飞瓜 · B 站 UP 主行业榜](https://bz.feigua.cn/ranking/categoryv2/0/1/0.html) | 按飞瓜指数排序，列出新增播放、点赞和评论。找 AI 创作者可先选「知识」或「科技」，再查近期投稿。 |
-| [飞瓜 · B 站 UP 主涨粉榜](https://bz.feigua.cn/ranking/Grow) | 可切日、周、月，看新增粉丝和涨粉率。两个飞瓜榜均为第三方统计，公开页只展示部分名次。 |
-| [新榜 · 平台榜单](https://ls.newrank.cn/rankmore) | 汇集抖音精选作者、快手 MCN 等多期榜单。各榜规则不同，先核对最近一期日期，部分已停更。 |
-| [vidIQ · YouTube 科技百强](https://vidiq.com/youtube-stats/top/category/tech/) | 按订阅数排名，附国家、视频量和累计观看量，覆盖数码与大众科技。 |
-| [Substack · 科技通讯 Top 25](https://substack.com/top/technology) | 平台公布的科技通讯和播客榜，可直接抽读文章。页面未披露完整排序公式。 |
-| [Graphtreon · Patreon 付费会员榜](https://graphtreon.com/top-patreon-creators) | 按付费会员数比较创作者的订阅规模，可切换播客、视频等分类。 |
-| [Graphtreon · Patreon 增长榜](https://graphtreon.com/top-growing-patreon) | 统计已有至少 300 名支持者的创作者，按过去一个月付费会员增长百分比排列。 |
-| [小报童专栏 · 订阅排行](https://xiaobaoto.com/ranking/) | 第三方汇总近 7 天新增和累计订阅。收入按现价乘订阅数估算，未扣优惠与退款，无法据此判断学员收益。 |
-
-<a id="list-16"></a>
-
-## 自由职业与接单
-
-| 榜单 | 排名依据与用途 |
-| --- | --- |
-| [Upwork · 2026 技能需求榜](https://www.upwork.com/research/in-demand-skills-2026) † | 以 2025 年美国客户签约项目的自由职业者收入为依据，分 6 类看需求规模和同比增长。技能总收入增长不等于个人涨薪。 |
-| [Fiverr · 2026 商业趋势指数](https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026) † | 从 2025 年 11 月至 2026 年 4 月的平台搜索数据找增长快的服务。搜索量不能当作成交量。 |
-| [YunoJuno · 2026 自由职业费率](https://www.yunojuno.com/freelancer-rates-report) | 用 2024–2025 年平台数据比较各领域高费率技能。美国按美元时薪、英国按英镑日薪展示，报价前先统一单位。 |
-| [牛津大学 Fairwork · 线上工作平台评分](https://fairwork.oii.ox.ac.uk/en/ratings/cloudwork/) | 按报酬、工作条件、合同、管理和劳动者代表机制打分，满分 10 分。可切换年份，在选接单平台前查权益保障。 |
-
-<a id="list-17"></a>
-
-## 副业参与调查
-
-下面按调查中的参与情况比较副业类型。问卷对象和年份不同，不能直接拼成一张全球收入榜。
-
-| 榜单 | 排名依据与用途 |
-| --- | --- |
-| [中国青年报 · 职场 B 计划](https://zqb.cyol.com/html/2021-01/07/nw.D110000zgqnb_20210107_4-03.htm) | 2021 年发布，调查 2,004 名职场青年，列出带货、写作与自媒体等选项占比。适合做历史对照。 |
-| [Markel Direct · 英国副业 Top 10](https://www.markeluk.com/knowledge-centre/uk-side-hustle-economy) | 保险商发布，Censuswide 于 2026 年 7 月调查 1,006 名已有副业的英国消费者，按常见程度列出前十。 |
-| [Omnisend · 四国副业调查](https://www.omnisend.com/side-hustles-report-2026/) | 营销软件商委托 Cint 于 2026 年 3 月调查美、英、加、澳共 4,511 人。可比较副业类型及线上卖家常用平台，注意报告偏重电商。 |
-
-<a id="list-18"></a>
-
-## 赚钱教学与经营案例
-
-**先看谁付钱、钱付给谁。** 课程销量只能反映购买情况。判断学员能否赚到钱，还需要同期全体学员人数、零收入和亏损比例、扣除成本后的收入中位数以及投入工时。本轮没有找到公开这些数据且可独立核验的导师榜。
-
-| 榜单 | 能用来判断什么 |
-| --- | --- |
-| [Apple 播客 · 中国大陆创业榜](https://podcasts.apple.com/cn/charts/1493) | 分热门节目和单集，适合先免费试听获客、定价和经营复盘。榜位只反映站内热度。 |
-| [Class Central · 创业课程分类推荐](https://www.classcentral.com/report/best-entrepreneurship-courses/) † | 2026 年编辑评选，按商业模式、销售等学习目标列出 7 门课及预计学时。包含商业课程，先核对授课方、费用和作业。 |
-| [Substack · 商业通讯 Top 25](https://substack.com/top/business) | 从平台榜找商业拆解与创业访谈。优先阅读列出获客成本、客户留存和失败原因的案例，留意作者自售产品。 |
-| [Shopify · 热销品类与增速榜](https://www.shopify.com/blog/trending-products) | 平台发布美国商家热销品类，文中增长榜对比 2025 与 2024 年 9 月。选品还要扣除进货、投放、物流和退货成本。 |
-| [TrustMRR · 创作者工具营收](https://trustmrr.com/category/content-creation) | 按累计营收浏览，对照近 30 天营收和月经常性收入。平台称接入支付数据核验，同时经营项目交易市场。样本自愿接入，营收不代表净利润。 |
-
-> **防骗提醒**　遇到保底回本、缴费解锁订单、先垫资刷单、拉人头返佣或贷款买课，先停止付款。小额返现也可能是诱饵。参见[中央网信办刊载的网络招工骗局案例](https://www.cac.gov.cn/2020-07/21/c_1596886053897954.htm)。
-
 <a id="contribute"></a>
 
 ## 收录与纠错
@@ -263,6 +312,8 @@
 优先收录发布方的一手榜单、公开评测和有稳定读者群的社区排行。第三方榜单应能说明数据来源或排序方法。平台热度榜即使没有公开完整算法，也可以用于观察站内趋势。广告位、无来源转载、个人随笔式推荐和一次性营销榜不收录。
 
 涉及赚钱教学时，请说明发布方是否卖课、收取推广佣金或经营相关交易平台。仅凭收入截图、成功学员故事或付费推荐排序的项目不收录。
+
+**时效规则**　优先链接自动切到最新一期的入口。新增时核对榜单实际统计期与刷新频率，注明证据。单期调查、固定年份报告另列。明确错过一个完整更新周期仍无新数据的榜单移入待复核区。遇到内容与标题年份不一致时，以统计区间为准。
 
 欢迎通过 Issue 或 Pull Request 补充榜单。请附上榜单名、官方直达链接、排序依据和适用场景。报告失效时，请注明跳转后的页面、访问地区或登录要求。
 
